@@ -1,0 +1,68 @@
+import { Testimonial } from "@/types";
+
+export const testimonials: Testimonial[] = [
+  {
+    id: "test1",
+    author: "Marcus T.",
+    location: "Los Angeles, CA",
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+    text: "NOIRE is the only brand I trust for quality streetwear. Every piece I've bought has held up perfectly. The heavyweight hoodies are unmatched.",
+    rating: 5,
+  },
+  {
+    id: "test2",
+    author: "Aisha K.",
+    location: "New York, NY",
+    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+    text: "Shipping was fast, packaging was premium, and the clothes exceeded expectations. The oversized tees have the perfect drape. 10/10 experience.",
+    rating: 5,
+  },
+  {
+    id: "test3",
+    author: "Jordan P.",
+    location: "Chicago, IL",
+    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80",
+    text: "Been buying from NOIRE since day one. The quality keeps getting better. My tactical cargos are my most-worn piece — they're indestructible.",
+    rating: 5,
+  },
+  {
+    id: "test4",
+    author: "Zara M.",
+    location: "Houston, TX",
+    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
+    text: "Finally a streetwear brand that actually delivers on quality. The puffer jacket I got is the warmest thing I own and looks incredible. Customer service was great too.",
+    rating: 5,
+  },
+  {
+    id: "test5",
+    author: "Devon R.",
+    location: "Atlanta, GA",
+    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
+    text: "My whole crew rocks NOIRE now. The hoodies are our go-to. Heavy weight, perfect oversized fit, and the colorways are always on point.",
+    rating: 5,
+  },
+  {
+    id: "test6",
+    author: "Luna S.",
+    location: "Miami, FL",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80",
+    text: "The combat boots changed my life. Premium leather, insanely comfortable, and they look better with every wear. Already planning my next order.",
+    rating: 4,
+  },
+  {
+    id: "test7",
+    author: "Chris L.",
+    location: "Seattle, WA",
+    avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80",
+    text: "As someone who's picky about blank hoodies, NOIRE nailed it. 420gsm, triple-stitched, no branding — exactly what I wanted. Bought 3 colors.",
+    rating: 5,
+  },
+  {
+    id: "test8",
+    author: "Priya N.",
+    location: "San Francisco, CA",
+    avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&q=80",
+    text: "The stealth windbreaker is my favorite spring jacket. Lightweight, packable, and the reflective logo catches light perfectly. NOIRE doesn't miss.",
+    rating: 5,
+  },
+];
